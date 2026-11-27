@@ -1,0 +1,22 @@
+window.__ROST = {
+ "Byt sista ljudet!": "sistaljudet-01",
+ "Hm. Det blev inget ord. Prova en annan!": "sistaljudet-02",
+ "Du hittade alla ord!": "sistaljudet-03",
+ "Bra jobbat! Alla ord är hittade.": "sistaljudet-04",
+ "mus": "sistaljudet-05",
+ "mur": "sistaljudet-06",
+ "mun": "sistaljudet-07",
+ "bok": "sistaljudet-08",
+ "bom": "sistaljudet-09",
+ "boj": "sistaljudet-10",
+ "kaj": "sistaljudet-11",
+ "kam": "sistaljudet-12",
+ "Rätt! mus": "sistaljudet-13",
+ "Rätt! mur": "sistaljudet-14",
+ "Rätt! mun": "sistaljudet-15",
+ "Rätt! bok": "sistaljudet-16",
+ "Rätt! bom": "sistaljudet-17",
+ "Rätt! boj": "sistaljudet-18",
+ "Rätt! kaj": "sistaljudet-19",
+ "Rätt! kam": "sistaljudet-20"
+};

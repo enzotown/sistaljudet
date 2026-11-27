@@ -1,0 +1,21 @@
+# Byt sista ljudet — meningar som spelas in hos Shipholm (en per rad, # = kommentar)
+Byt sista ljudet!
+Hm. Det blev inget ord. Prova en annan!
+Du hittade alla ord!
+Bra jobbat! Alla ord är hittade.
+mus
+mur
+mun
+bok
+bom
+boj
+kaj
+kam
+Rätt! mus
+Rätt! mur
+Rätt! mun
+Rätt! bok
+Rätt! bom
+Rätt! boj
+Rätt! kaj
+Rätt! kam

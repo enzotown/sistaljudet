@@ -1,0 +1,16 @@
+{
+  "name": "Byt sista ljudet",
+  "short_name": "Sista ljudet",
+  "description": "Byt sista ljudet i ordet och hör ett nytt ord bli till.",
+  "lang": "sv",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#dcefdd",
+  "theme_color": "#dcefdd",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
