@@ -593,7 +593,7 @@ function drawIntro() {
 
 function drawSpel() {
   drawBg();
-  text('Byt sista ljudet', W * 0.045, L.top, L.titleFs, COL.dim, 'left');
+  text('Byt sista ljudet', Math.max(W * 0.045, 84), L.top, L.titleFs, COL.dim, 'left');
   drawKottenSpel();
   drawMedaljer();
   drawCard();
