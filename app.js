@@ -8,6 +8,9 @@
    Ingen förlust, ingen tidspress, ingen text att läsa (bilden och rösten bär). Allt i canvas. */
 'use strict';
 
+/* Skolappar's snippet (kotten.js from skolappar.org): rounds for a teacher's class mode */
+const report = (name, value) => window.skolappar?.event(name, value);
+
 const cv = document.getElementById('c');
 const ctx = cv.getContext('2d');
 
@@ -663,6 +666,7 @@ function nyFamilj() {
   const fake = f.fake.map(s => ({ slut: s, real: false, ord: f.stam + s }));
   G.tray = shuffle(rest.concat(fake));
   layout();
+  report('round_start');
   setTimeout(() => { if (G.screen === 'spel') speak(G.word.ord, true); }, 350);
   setTimeout(() => { if (G.screen === 'spel') speak(ROST.fraga, true); }, 1250);
 }
@@ -684,6 +688,7 @@ function apply(b) {
     b.shake = G.t;
     SND.fel();
     G.misses++;
+    report('hint');
     speak(ROST.nej, true);
     return;
   }
@@ -701,6 +706,9 @@ function apply(b) {
 
   if (G.tray.filter(t => t.real).length === 0) {
     G.until = G.t + 2.9;
+    /* the share of the family's bricks that made a word at the first try */
+    const hittade = f.ord.length - 1;
+    report('round_done', Math.round(100 * hittade / (hittade + G.misses)));
     SND.win();
     setTimeout(() => { if (G.screen === 'spel') speak(ROST.alla, true); }, 1300);
     for (let k = 0; k < 22; k++) konfetti(W / 2, H * 0.45, 1);
